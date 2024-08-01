@@ -3,9 +3,6 @@
 ## 概要
 OS には Raspberry Pi OS (Raspbian) を採用し、slee-Pi3 の動作に必要なツールをセットアップしています。  
 
-* 初期ログインユーザーが設定されていません  
-Raspberry Pi OS と同様の手順でユーザーの追加を行ってください。  
-
 * I2C を有効にしています  
 slee-Pi3 は標準で I2C アドレスの 0x6E と 0x6F を使用します。  
 
@@ -24,7 +21,10 @@ https://mechatrax.com/data/slee-pi3/
 [リリースノート](https://github.com/mechatrax/slee-pi3/blob/main/os/Readme.md)  
 
 ## その他
-ansible を使用して同等の環境を構築することもできます。  
+* 初期ログインユーザーが設定されていません  
+Raspberry Pi OS と同様の手順でユーザーの追加を行ってください。  
+
+* ansible を使用して同等の環境を構築することもできます。  
 詳細はリンク先を参照してください。  
 https://github.com/mechatrax/ansible-mechatrax-playbook
 
