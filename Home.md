@@ -13,11 +13,6 @@
   1.2 [パッケージのインストール](../wiki/ソフトウェア#12-パッケージのインストール)  
   1.3 [時刻の反映](../wiki/ソフトウェア#13-時刻の反映)  
 2. [パッケージ](../wiki/ソフトウェア#2-パッケージ)  
-  2.1 [sleepi3-dkms](../wiki/ソフトウェア#21-sleepi3-dkms)  
-  2.2 [sleepi3-firmware](../wiki/ソフトウェア#22-sleepi3-firmware)  
-  2.3 [sleepi3-monitor](../wiki/ソフトウェア#23-sleepi3-monitor)  
-  2.4 [sleepi3-utils](../wiki/ソフトウェア#24-sleepi3-utils)  
-  2.5 [python-sleepi](../wiki/ソフトウェア#25-python-sleepi)
 
 ## OS イメージ
 * [OS イメージ](../wiki/OSイメージ)  
