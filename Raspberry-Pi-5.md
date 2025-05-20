@@ -23,10 +23,12 @@ System: 32-bit / 64-bit
 Kernel version: 6.12
 Debian version: 12 (bookworm)
 ```
-※  32-bit 環境で rpi-6.12 カーネルを使用する場合、slee-Pi 3 は利用できません。詳細は次項をご覧ください。  
+
+> [!WARNING]
+> 32-bit 環境で rpi-6.12 カーネルを使用する場合、slee-Pi 3 は利用できません。詳細は次項をご覧ください。  
 
 ### 32-bit 環境での注意点
-rpi-6.12 カーネルを使用した場合、slee-Pi 3 に搭載されている [RTC（リアルタイムクロック）](https://github.com/mechatrax/slee-pi3/wiki/%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2#4-%E3%83%AA%E3%82%A2%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB)が Raspberry Pi 5 上で認識されないことを確認しています。  
+rpi-6.12 カーネルを使用した場合、slee-Pi 3 に搭載されている [RTC（リアルタイムクロック）](https://github.com/mechatrax/slee-pi3/wiki/ハードウェア#4-リアルタイムクロック)が Raspberry Pi 5 上で認識されないことを確認しています。  
 これは、rpi-6.12 カーネルに含まれる RTC モジュールとの互換性が無いために発生する問題です。  
 32-bit 環境において互換性のあるカーネルモジュールを .deb パッケージとして提供することが現実的ではないため非対応としています。  
 
