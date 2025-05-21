@@ -15,7 +15,7 @@
 2. [パッケージ](../wiki/ソフトウェア#2-パッケージ)  
 
 ## OS イメージ
-* [OS イメージ](../wiki/OSイメージ)  
+* [Raspberry Pi OS](../wiki/OSイメージ)  
 
 ## [互換性情報](../wiki/互換性情報)
 * [Raspberry Pi 5](../wiki/Raspberry-Pi-5)  
