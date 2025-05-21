@@ -1,13 +1,13 @@
-ここでは、slee-Pi3 用の SD カードの OS イメージに関する技術資料等を公開しています。  
+ここでは、slee-Pi 3 用の SD カードの OS イメージに関する技術資料等を公開しています。  
 
 ## 概要
-OS には Raspberry Pi OS (Raspbian) を採用し、slee-Pi3 の動作に必要なツールをセットアップしています。  
+OS には Raspberry Pi OS (Raspbian) を採用し、slee-Pi 3 の動作に必要なツールをセットアップしています。  
 
 * I2C を有効にしています  
-slee-Pi3 は標準で I2C アドレスの 0x6E と 0x6F を使用します。  
+slee-Pi 3 は標準で I2C アドレスの 0x6E と 0x6F を使用します。  
 
 * I2C の周波数を固定しています  
-slee-Pi3 の誤動作を防ぐために core_freq=250 に設定しています。  
+slee-Pi 3 の誤動作を防ぐために core_freq=250 に設定しています。  
 
 ## ダウンロード
 OS のイメージファイルは次のリンク先からダウンロードできます。  
@@ -27,4 +27,3 @@ Raspberry Pi OS と同様の手順でユーザーの追加を行ってくださ�
 * ansible を使用して同等の環境を構築することもできます。  
 詳細はリンク先を参照してください。  
 https://github.com/mechatrax/ansible-mechatrax-playbook
-
